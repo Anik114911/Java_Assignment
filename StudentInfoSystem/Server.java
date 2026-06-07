@@ -8,7 +8,7 @@ public class Server {
         HashMap<Integer, Integer[]> studentMarks = new HashMap<>();
         String[] studentNames = new String[100];
         int studentCount = 0;
-        try (ServerSocket serverSocket = new ServerSocket(5050)) {
+        try (ServerSocket serverSocket = new ServerSocket(5000)) {
             System.out.println("Server is running and waiting for a client connection on port 5000...");
             Socket socket = serverSocket.accept();
             System.out.println("Client connected successfully!\n");
